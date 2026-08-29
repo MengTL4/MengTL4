@@ -14,6 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[![Anurag's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=MengTL4&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=MengTL4&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MengTL4&theme=default)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MengTL4&theme=default)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MengTL4&theme=default)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=MengTL4)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
