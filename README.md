@@ -1,4 +1,7 @@
-### Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
+  <img src="./assets/typing-light.svg" alt="Hi, I'm MengTL4. TypeScript, C#, Python, Go. Web apps, automation, game tools.">
+</picture>
 
 <!--
 **MengTL4/MengTL4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
